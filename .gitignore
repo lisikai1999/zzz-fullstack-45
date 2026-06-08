@@ -1,12 +1,7 @@
 __pycache__/
 *.pyc
-*.pyo
-*.db
-*.sqlite
-.env
 .venv/
-venv/
+*.db
 node_modules/
 dist/
-.pytest_cache/
 .DS_Store
